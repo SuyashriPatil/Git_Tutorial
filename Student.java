@@ -4,6 +4,6 @@ public class Student{
 {
     int age=22;
     String name="Suyashri";
-    System.out.println("Age =" + age);
+    
 }
 }
